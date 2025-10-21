@@ -1,0 +1,38 @@
+.page{
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #6b73ff 0%, #000dff 100%);
+}
+
+.card{
+  width: 560px;
+  max-width: 92vw;
+  background: #fff;
+  border-radius: 12px;
+  padding: 28px 28px 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+
+.title{
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.hint{
+  text-align: center;
+  color: #8c8c8c;
+  margin-top: 12px;
+}
+
+.footer{
+  margin-top: 20px;
+  padding-top: 12px;
+  border-top: 1px solid #f0f0f0;
+  text-align: center;
+  color: #8c8c8c;
+}
+
